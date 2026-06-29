@@ -1,0 +1,16 @@
+# solidity5
+blockchain bas
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.20;
+
+contract HelloWorld {
+    string public greeting = "سلام دنیا! این اولین قرارداد هوشمند من است.";
+
+    function setGreeting(string memory _greeting) public {
+        greeting = _greeting;
+    }
+
+    function getGreeting() public view returns (string memory) {
+        return greeting;
+    }
+}
